@@ -10,7 +10,7 @@ Usage:
 
 ```yaml
 - name: setup awscli
-  uses: hsupu@setup-awscli@v1
+  uses: jwhitcraft/setup-awscli@v1
   with:
     # these are default values
     install-dir: /usr/local/aws-cli
